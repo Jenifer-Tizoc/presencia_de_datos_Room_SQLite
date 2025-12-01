@@ -12,6 +12,18 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Persistencia_en_room_sqlite">
         <activity
+            android:name=".view.CarAdapter"
+            android:exported="false" />
+        <activity
+            android:name=".view.HomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.ListCarActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.CarActivity"
+            android:exported="false" />
+        <activity
             android:name=".view.AddCarActivity"
             android:exported="false" />
         <activity

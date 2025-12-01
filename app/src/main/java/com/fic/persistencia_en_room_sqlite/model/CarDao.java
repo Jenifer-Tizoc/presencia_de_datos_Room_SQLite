@@ -21,8 +21,8 @@ public interface CarDao {
     @Delete
     void delete(Car car);
 
-    @Query("SELECT * FROM cars")
-    List<Car> getAllCars();
+    @Query("SELECT * FROM car")
+    List<Car> getAllCar();
 
 
 }

@@ -4,7 +4,7 @@ import androidx.room.ColumnInfo;
 import androidx.room.Entity;
 import androidx.room.PrimaryKey;
 
-@Entity(tableName = "Cars")
+@Entity(tableName = "Car")
 public class Car {
     @PrimaryKey(autoGenerate = true)
     public int id;
@@ -12,7 +12,10 @@ public class Car {
     @ColumnInfo(name = "brand")
     public String brand;
 
-    @ColumnInfo(name = "type")
+    @ColumnInfo(name = "type_car")
     public String type;
+
+    @ColumnInfo(name = "model_of_car")
+    public String modelOfCar;
 
 }

@@ -8,7 +8,7 @@ import androidx.room.Room;
 import androidx.room.RoomDatabase;
 
 
-@Database(entities ={Car.class}, version = 1)
+@Database(entities = {Car.class}, version = 2, exportSchema = false)
 public abstract class CarDatabase extends  RoomDatabase{
     private static CarDatabase INSTANCE;
     public abstract CarDao carDao();
@@ -19,13 +19,12 @@ public abstract class CarDatabase extends  RoomDatabase{
                     context.getApplicationContext(),
                     CarDatabase.class,
                     "car_database"
-            ).allowMainThreadQueries().build();
+            ).fallbackToDestructiveMigration()
+                    .allowMainThreadQueries()
+                    .build();
         }
 
         return INSTANCE;
     }
-
-
-
 
 }

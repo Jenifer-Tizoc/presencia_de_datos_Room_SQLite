@@ -19,11 +19,12 @@ public class CarController {
     }
 
 
-    public boolean addCar(String brand, String type) {
+    public boolean addCar(String brand, String type, String modelOfCar) {
         try{
             Car car = new Car();
             car.brand=brand;
             car.type=type;
+            car.modelOfCar=modelOfCar;
 
             carDao.insert(car);
 
@@ -35,8 +36,8 @@ public class CarController {
         }
     }
     //get all books
-    public List<Car> getAllCars(){
-        return carDao.getAllCars();
+    public List<Car> getAllCar(){
+        return carDao.getAllCar();
     }
 
     //update
